@@ -28,6 +28,25 @@ import CourseDetails from "./pages/CourseDetails";
 import LessonView from "./pages/LessonView";
 import PracticeExam from "./pages/PracticeExam";
 import ExamSimulationRun from "./pages/ExamSimulationRun";
+import TeacherDashboard from "./pages/TeacherDashboard";
+import DutyRoster from "./pages/DutyRoster";
+import Class from "./pages/Class";
+import TeacherReports from "./pages/TeacherReports";
+import Courses from "./pages/Courses";
+import AttendanceRegister from "./pages/AttendanceRegister";
+import MeetingReport from "./pages/MeetingReport";
+import AttendanceHistory from "./pages/AttendanceHistory";
+import Exams from "./pages/Exams";
+import HomeWorks from "./pages/HomeWorks";
+import Tickets from "./pages/Tickets";
+import Complaints from "./pages/Complaints";
+import HomeWorkQuestions from "./pages/HomeWorkQuestions";
+import ExamQuestionSheet from "./pages/ExamQuestionSheet";
+import HomeWorkDetails from "./pages/HomeWorkDetails";
+import TicketDetail from "./pages/TicketDetail";
+import Questions from "./pages/Questions";
+import GenerateExam from "./pages/GenerateExam";
+
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -66,6 +85,24 @@ export default function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/" element={<Dashboard onMenuClick={() => setMenuOpen(true)} />} />   
             <Route path="/student-dashboard" element={<StudentDashboard onMenuClick={() => setMenuOpen(true)} />} />
+              <Route path="/teacher-dashboard" element={<TeacherDashboard onMenuClick={() => setMenuOpen(true)} />} />
+                <Route path="/duty-roster" element={<DutyRoster onMenuClick={() => setMenuOpen(true)} />} />
+                <Route path="/class" element={<Class onMenuClick={() => setMenuOpen(true)} />} />
+                  <Route path="/teacher-reports" element={<TeacherReports onMenuClick={() => setMenuOpen(true)} />} />
+                    <Route path="/courses" element={<Courses onMenuClick={() => setMenuOpen(true)} />} />
+                      <Route path="/attendance-register" element={<AttendanceRegister onMenuClick={() => setMenuOpen(true)} />} />
+                        <Route path="/meeting-report" element={<MeetingReport onMenuClick={() => setMenuOpen(true)} />} />
+                          <Route path="/attendance-history" element={<AttendanceHistory onMenuClick={() => setMenuOpen(true)} />} />
+                            <Route path="/exams" element={<Exams onMenuClick={() => setMenuOpen(true)} />} />
+                              <Route path="/homeworks" element={<HomeWorks onMenuClick={() => setMenuOpen(true)} />} />
+                                <Route path="/tickets" element={<Tickets onMenuClick={() => setMenuOpen(true)} />} />
+                                  <Route path="/complaints" element={<Complaints onMenuClick={() => setMenuOpen(true)} />} />
+                                    <Route path="/home-work-questions" element={<HomeWorkQuestions onMenuClick={() => setMenuOpen(true)} />} />
+                                      <Route path="/exam-question-sheet" element={<ExamQuestionSheet onMenuClick={() => setMenuOpen(true)} />} />
+                                        <Route path="/home-work-details" element={<HomeWorkDetails onMenuClick={() => setMenuOpen(true)} />} />
+                                          <Route path="/questions" element={<Questions onMenuClick={() => setMenuOpen(true)} />} />
+                                            <Route path="/generate-exam" element={<GenerateExam onMenuClick={() => setMenuOpen(true)} />} />
+                                          <Route path="/ticket-detail" element={<TicketDetail onMenuClick={() => setMenuOpen(true)} />} />
               <Route path="/my-course" element={<MyCourse onMenuClick={() => setMenuOpen(true)} />} />
               <Route path="/my-schedule" element={<MySchedule onMenuClick={() => setMenuOpen(true)} />} />
               <Route path="/Attendance" element={<Attendance onMenuClick={() => setMenuOpen(true)} />} />

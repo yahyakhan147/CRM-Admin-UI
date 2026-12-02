@@ -107,10 +107,154 @@ function ChatIcon(props) {
 </svg>
   );
 }
+function DutyRosterIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11 5.54895V18.6106M4.58337 7.56678C5.74367 7.74648 7.038 8.04522 8.25004 8.51392M4.58337 11.2334C5.16957 11.3242 5.78998 11.4454 6.41671 11.6035M3.66151 2.76036C5.69502 2.99015 8.42708 3.60832 10.3738 4.97244C10.7479 5.23461 11.2521 5.23461 11.6263 4.97244C13.573 3.60832 16.3051 2.99015 18.3386 2.76036C19.345 2.64664 20.1667 3.48705 20.1667 4.52395V14.85C20.1667 15.8869 19.345 16.7276 18.3386 16.8413C16.3051 17.0711 13.573 17.6893 11.6263 19.0534C11.2521 19.3156 10.7479 19.3156 10.3738 19.0534C8.42708 17.6893 5.69502 17.0711 3.66151 16.8413C2.6551 16.7276 1.83337 15.8869 1.83337 14.85V4.52395C1.83337 3.48705 2.6551 2.64664 3.66151 2.76036Z" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+</svg>
+  );
+}
+function ClassIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+    <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.75 18.75H2.75C2.21957 18.75 1.71086 18.5393 1.33579 18.1642C0.960714 17.7891 0.75 17.2804 0.75 16.75V4.75C0.75 4.21957 0.960714 3.71086 1.33579 3.33579C1.71086 2.96071 2.21957 2.75 2.75 2.75H14.75C15.2804 2.75 15.7891 2.96071 16.1642 3.33579C16.5393 3.71086 16.75 4.21957 16.75 4.75V9.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M12.75 0.75V4.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 0.75V4.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M0.75 8.75H16.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M13.75 14.75C13.75 15.2804 13.9607 15.7891 14.3358 16.1642C14.7109 16.5393 15.2196 16.75 15.75 16.75C16.2804 16.75 16.7891 16.5393 17.1642 16.1642C17.5393 15.7891 17.75 15.2804 17.75 14.75C17.75 14.2196 17.5393 13.7109 17.1642 13.3358C16.7891 12.9607 16.2804 12.75 15.75 12.75C15.2196 12.75 14.7109 12.9607 14.3358 13.3358C13.9607 13.7109 13.75 14.2196 13.75 14.75Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M18.75 19.75C18.75 19.2196 18.5393 18.7109 18.1642 18.3358C17.7891 17.9607 17.2804 17.75 16.75 17.75H14.75C14.2196 17.75 13.7109 17.9607 13.3358 18.3358C12.9607 18.7109 12.75 19.2196 12.75 19.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function TeacherReportsIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.75 14.75C10.75 15.8109 11.1714 16.8283 11.9216 17.5784C12.6717 18.3286 13.6891 18.75 14.75 18.75C15.8109 18.75 16.8283 18.3286 17.5784 17.5784C18.3286 16.8283 18.75 15.8109 18.75 14.75C18.75 13.6891 18.3286 12.6717 17.5784 11.9216C16.8283 11.1714 15.8109 10.75 14.75 10.75C13.6891 10.75 12.6717 11.1714 11.9216 11.9216C11.1714 12.6717 10.75 13.6891 10.75 14.75Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M14.75 10.75V14.75H18.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9.75 0.75V4.75C9.75 5.01522 9.85536 5.26957 10.0429 5.45711C10.2304 5.64464 10.4848 5.75 10.75 5.75H14.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9.25 18.75H2.75C2.21957 18.75 1.71086 18.5393 1.33579 18.1642C0.960714 17.7891 0.75 17.2804 0.75 16.75V2.75C0.75 2.21957 0.960714 1.71086 1.33579 1.33579C1.71086 0.960714 2.21957 0.75 2.75 0.75H9.75L14.75 5.75V7.75M14.75 10.75V14.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function CoursesIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.75 1.75024C0.75 1.48503 0.855357 1.23067 1.04289 1.04314C1.23043 0.855601 1.48478 0.750244 1.75 0.750244H3.75C4.01522 0.750244 4.26957 0.855601 4.45711 1.04314C4.64464 1.23067 4.75 1.48503 4.75 1.75024V15.7502C4.75 16.0155 4.64464 16.2698 4.45711 16.4574C4.26957 16.6449 4.01522 16.7502 3.75 16.7502H1.75C1.48478 16.7502 1.23043 16.6449 1.04289 16.4574C0.855357 16.2698 0.75 16.0155 0.75 15.7502V1.75024Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 1.75024C4.75 1.48503 4.85536 1.23067 5.04289 1.04314C5.23043 0.855601 5.48478 0.750244 5.75 0.750244H7.75C8.01522 0.750244 8.26957 0.855601 8.45711 1.04314C8.64464 1.23067 8.75 1.48503 8.75 1.75024V15.7502C8.75 16.0155 8.64464 16.2698 8.45711 16.4574C8.26957 16.6449 8.01522 16.7502 7.75 16.7502H5.75C5.48478 16.7502 5.23043 16.6449 5.04289 16.4574C4.85536 16.2698 4.75 16.0155 4.75 15.7502V1.75024Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M0.75 4.75024H4.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 12.7502H8.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9.55295 1.31029L11.737 0.780287C12.299 0.645287 12.87 0.970287 13.019 1.51229L16.714 14.9303C16.7791 15.1759 16.7503 15.4371 16.633 15.6626C16.5157 15.888 16.3185 16.0616 16.08 16.1493L15.947 16.1903L13.763 16.7203C13.201 16.8553 12.63 16.5303 12.481 15.9883L8.78595 2.57029C8.72077 2.32464 8.74964 2.0635 8.86691 1.83802C8.98418 1.61254 9.1814 1.43896 9.41995 1.35129L9.55295 1.31029Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9.75 5.75024L13.75 4.75024" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M11.75 12.7503L15.673 11.7703" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function AttendanceRegisterIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.75 2.75H2.75C2.21957 2.75 1.71086 2.96071 1.33579 3.33579C0.960714 3.71086 0.75 4.21957 0.75 4.75V16.75C0.75 17.2804 0.960714 17.7891 1.33579 18.1642C1.71086 18.5393 2.21957 18.75 2.75 18.75H12.75C13.2804 18.75 13.7891 18.5393 14.1642 18.1642C14.5393 17.7891 14.75 17.2804 14.75 16.75V4.75C14.75 4.21957 14.5393 3.71086 14.1642 3.33579C13.7891 2.96071 13.2804 2.75 12.75 2.75H10.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 2.75C4.75 2.21957 4.96071 1.71086 5.33579 1.33579C5.71086 0.960714 6.21957 0.75 6.75 0.75H8.75C9.28043 0.75 9.78914 0.960714 10.1642 1.33579C10.5393 1.71086 10.75 2.21957 10.75 2.75C10.75 3.28043 10.5393 3.78914 10.1642 4.16421C9.78914 4.53929 9.28043 4.75 8.75 4.75H6.75C6.21957 4.75 5.71086 4.53929 5.33579 4.16421C4.96071 3.78914 4.75 3.28043 4.75 2.75Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 11.75H4.76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 14.75H4.76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M7.75 13.75L8.75 14.75L11.75 11.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function MeetingReportIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.75 0.75H18.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M1.75 0.75V10.75C1.75 11.2804 1.96071 11.7891 2.33579 12.1642C2.71086 12.5393 3.21957 12.75 3.75 12.75H15.75C16.2804 12.75 16.7891 12.5393 17.1642 12.1642C17.5393 11.7891 17.75 11.2804 17.75 10.75V0.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9.75 12.75V16.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M6.75 16.75H12.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M5.75 8.75L8.75 5.75L10.75 7.75L13.75 4.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function ExamsIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.75 18.25V3.25C0.75 2.58696 1.01339 1.95107 1.48223 1.48223C1.95107 1.01339 2.58696 0.75 3.25 0.75H15.75C16.0152 0.75 16.2696 0.855357 16.4571 1.04289C16.6446 1.23043 16.75 1.48478 16.75 1.75V15.75M0.75 18.25C0.75 18.913 1.01339 19.5489 1.48223 20.0178C1.95107 20.4866 2.58696 20.75 3.25 20.75H15.75C16.0152 20.75 16.2696 20.6446 16.4571 20.4571C16.6446 20.2696 16.75 20.0152 16.75 19.75V15.75M0.75 18.25C0.75 17.587 1.01339 16.9511 1.48223 16.4822C1.95107 16.0134 2.58696 15.75 3.25 15.75H16.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M5.75 8.25L7.75 10.25L11.75 6.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function HomeWorksIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.4 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V12.6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M2 6H6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M2 10H6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M2 14H6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M2 18H6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M21.378 5.62615C21.7763 5.22779 22.0001 4.68751 22.0001 4.12415C22.0001 3.56079 21.7763 3.0205 21.378 2.62215C20.9796 2.22379 20.4393 2 19.876 2C19.3126 2 18.7723 2.22379 18.374 2.62215L13.364 7.63415C13.1262 7.87177 12.9522 8.16548 12.858 8.48815L12.021 11.3581C11.9959 11.4442 11.9944 11.5354 12.0166 11.6222C12.0389 11.7091 12.084 11.7883 12.1474 11.8517C12.2108 11.9151 12.2901 11.9603 12.3769 11.9825C12.4637 12.0048 12.5549 12.0032 12.641 11.9781L15.511 11.1411C15.8336 11.0469 16.1274 10.8729 16.365 10.6351L21.378 5.62615Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function TicketsIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.75 4.75C1.54565 4.75 2.30871 5.06607 2.87132 5.62868C3.43393 6.19129 3.75 6.95435 3.75 7.75C3.75 8.54565 3.43393 9.30871 2.87132 9.87132C2.30871 10.4339 1.54565 10.75 0.75 10.75V12.75C0.75 13.2804 0.960714 13.7891 1.33579 14.1642C1.71086 14.5393 2.21957 14.75 2.75 14.75H18.75C19.2804 14.75 19.7891 14.5393 20.1642 14.1642C20.5393 13.7891 20.75 13.2804 20.75 12.75V10.75C19.9544 10.75 19.1913 10.4339 18.6287 9.87132C18.0661 9.30871 17.75 8.54565 17.75 7.75C17.75 6.95435 18.0661 6.19129 18.6287 5.62868C19.1913 5.06607 19.9544 4.75 20.75 4.75V2.75C20.75 2.21957 20.5393 1.71086 20.1642 1.33579C19.7891 0.960714 19.2804 0.75 18.75 0.75H2.75C2.21957 0.75 1.71086 0.960714 1.33579 1.33579C0.960714 1.71086 0.75 2.21957 0.75 2.75V4.75Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M7.75 4.75H7.76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M13.75 4.75L7.75 10.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M13.75 10.75H13.76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function QuestionsIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.9426 1.25H12.0574C14.3658 1.24999 16.1748 1.24998 17.5863 1.43975C19.031 1.63399 20.1711 2.03933 21.0659 2.93414C21.9607 3.82895 22.366 4.96897 22.5603 6.41371C22.75 7.82519 22.75 9.63423 22.75 11.9426V12.0574C22.75 14.3658 22.75 16.1748 22.5603 17.5863C22.366 19.031 21.9607 20.1711 21.0659 21.0659C20.1711 21.9607 19.031 22.366 17.5863 22.5603C16.1748 22.75 14.3658 22.75 12.0574 22.75H11.9426C9.63423 22.75 7.82519 22.75 6.41371 22.5603C4.96897 22.366 3.82895 21.9607 2.93414 21.0659C2.03933 20.1711 1.63399 19.031 1.43975 17.5863C1.24998 16.1748 1.24999 14.3658 1.25 12.0574V11.9426C1.24999 9.63423 1.24998 7.82519 1.43975 6.41371C1.63399 4.96897 2.03933 3.82895 2.93414 2.93414C3.82895 2.03933 4.96897 1.63399 6.41371 1.43975C7.82519 1.24998 9.63423 1.24999 11.9426 1.25ZM6.61358 2.92637C5.33517 3.09825 4.56445 3.42514 3.9948 3.9948C3.42514 4.56445 3.09825 5.33517 2.92637 6.61358C2.75159 7.91356 2.75 9.62177 2.75 12C2.75 14.3782 2.75159 16.0864 2.92637 17.3864C3.09825 18.6648 3.42514 19.4355 3.9948 20.0052C4.56445 20.5749 5.33517 20.9018 6.61358 21.0736C7.91356 21.2484 9.62177 21.25 12 21.25C14.3782 21.25 16.0864 21.2484 17.3864 21.0736C18.6648 20.9018 19.4355 20.5749 20.0052 20.0052C20.5749 19.4355 20.9018 18.6648 21.0736 17.3864C21.2484 16.0864 21.25 14.3782 21.25 12C21.25 9.62177 21.2484 7.91356 21.0736 6.61358C20.9018 5.33517 20.5749 4.56445 20.0052 3.9948C19.4355 3.42514 18.6648 3.09825 17.3864 2.92637C16.0864 2.75159 14.3782 2.75 12 2.75C9.62177 2.75 7.91356 2.75159 6.61358 2.92637ZM10.5172 6.4569C10.8172 6.74256 10.8288 7.21729 10.5431 7.51724L7.68596 10.5172C7.5444 10.6659 7.34812 10.75 7.14286 10.75C6.9376 10.75 6.74131 10.6659 6.59975 10.5172L5.4569 9.31724C5.17123 9.01729 5.18281 8.54256 5.48276 8.2569C5.78271 7.97123 6.25744 7.98281 6.5431 8.28276L7.14286 8.9125L9.4569 6.48276C9.74256 6.18281 10.2173 6.17123 10.5172 6.4569ZM12.25 9C12.25 8.58579 12.5858 8.25 13 8.25H18C18.4142 8.25 18.75 8.58579 18.75 9C18.75 9.41421 18.4142 9.75 18 9.75H13C12.5858 9.75 12.25 9.41421 12.25 9ZM10.5172 13.4569C10.8172 13.7426 10.8288 14.2173 10.5431 14.5172L7.68596 17.5172C7.5444 17.6659 7.34812 17.75 7.14286 17.75C6.9376 17.75 6.74131 17.6659 6.59975 17.5172L5.4569 16.3172C5.17123 16.0173 5.18281 15.5426 5.48276 15.2569C5.78271 14.9712 6.25744 14.9828 6.5431 15.2828L7.14286 15.9125L9.4569 13.4828C9.74256 13.1828 10.2173 13.1712 10.5172 13.4569ZM12.25 16C12.25 15.5858 12.5858 15.25 13 15.25H18C18.4142 15.25 18.75 15.5858 18.75 16C18.75 16.4142 18.4142 16.75 18 16.75H13C12.5858 16.75 12.25 16.4142 12.25 16Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+</svg>
+
+
+  );
+}
+function ComplaintsIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="17" r="1" fill="currentColor"/>
+<path d="M12 14L12 7M5.33248 4.71069L10.3708 2.36419C11.4134 1.8786 12.6036 1.8786 13.6462 2.36419L18.6646 4.70139C20.1321 5.38485 21.0953 6.92095 20.9925 8.60032C20.5981 15.0419 18.8406 17.9539 14.0899 21.3322C12.8361 22.2238 11.1823 22.2216 9.92759 21.3315C5.1914 17.9715 3.36871 15.1001 3.00617 8.57773C2.91343 6.90939 3.87515 5.38942 5.33248 4.71069Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
 
 const defaultLinks = [
   { to: "/", label: "Dashboard", icon: DashboardIcon, end: true },
   { to: "/student-dashboard", label: "Student Dashboard", icon: DashboardIcon, end: true },
+  { to: "/teacher-dashboard", label: "Teacher Dashboard", icon: DashboardIcon, end: true },
+  { to: "/duty-roster", label: "My Duty Roster", icon: DutyRosterIcon},
+  { to: "/class", label: "Class", icon: ClassIcon},
+  { to: "/teacher-reports", label: "Teacher Reports", icon: TeacherReportsIcon},
+  { to: "/courses", label: "Courses", icon: CoursesIcon},
+  { to: "/attendance-register", label: "Attendance Register", icon: AttendanceRegisterIcon},
+  { to: "/exams", label: "Exams", icon: ExamsIcon},
+  { to: "/homeworks", label: "HomeWorks", icon: HomeWorksIcon},
+  { to: "/questions", label: "Questions", icon: QuestionsIcon},
+  { to: "/generate-exam", label: "Generate Exam", icon: QuestionsIcon},
+  { to: "/tickets", label: "Tickets", icon: TicketsIcon},
+  { to: "/complaints", label: "Complaints", icon: ComplaintsIcon},
+  { to: "/meeting-report", label: "Student Report", icon: MeetingReportIcon},
   { to: "/Certificates", label: "Certificates", icon: CertificateIcon},
   { to: "/Funding", label: "Funding", icon: FundingIcon},
   { to: "/New Customer", label: "New Customer", icon: CustomerIcon },

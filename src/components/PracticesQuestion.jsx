@@ -121,7 +121,6 @@ export default function PracitcesQuestion() {
   const progress = Math.round((answered / questions.length) * 100);
   const isFirst = index === 0;
   const isLast = index === questions.length - 1;
-
   const select = (optionIndex) => setAnswers((prev) => ({ ...prev, [q.id]: optionIndex }));
 
   return (
