@@ -1,4 +1,4 @@
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import {
   BookOpen,
   BarChart3,
@@ -9,9 +9,14 @@ import {
   GraduationCap,
   LogOut,
   Presentation,
+  Building2,
+  Package,
+  ShieldCheck,
+  Users,
   X,
 } from "lucide-react";
-import { Fragment, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
+import ParticipantsAdmin from "../pages/ParticipantsAdmin";
 
 function DashboardIcon(props) {
   const { size = 24, ...rest } = props;
@@ -169,6 +174,7 @@ function AttendanceRegisterIcon(props) {
 
   );
 }
+
 function MeetingReportIcon(props) {
   const { size = 24, ...rest } = props;
   return (
@@ -238,8 +244,76 @@ function ComplaintsIcon(props) {
 
   );
 }
+function ClassRoomIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.75 18.75H2.75C2.21957 18.75 1.71086 18.5393 1.33579 18.1642C0.960714 17.7891 0.75 17.2804 0.75 16.75V4.75C0.75 4.21957 0.960714 3.71086 1.33579 3.33579C1.71086 2.96071 2.21957 2.75 2.75 2.75H14.75C15.2804 2.75 15.7891 2.96071 16.1642 3.33579C16.5393 3.71086 16.75 4.21957 16.75 4.75V9.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M12.75 0.75V4.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 0.75V4.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M0.75 8.75H16.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M13.75 14.75C13.75 15.2804 13.9607 15.7891 14.3358 16.1642C14.7109 16.5393 15.2196 16.75 15.75 16.75C16.2804 16.75 16.7891 16.5393 17.1642 16.1642C17.5393 15.7891 17.75 15.2804 17.75 14.75C17.75 14.2196 17.5393 13.7109 17.1642 13.3358C16.7891 12.9607 16.2804 12.75 15.75 12.75C15.2196 12.75 14.7109 12.9607 14.3358 13.3358C13.9607 13.7109 13.75 14.2196 13.75 14.75Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M18.75 19.75C18.75 19.2196 18.5393 18.7109 18.1642 18.3358C17.7891 17.9607 17.2804 17.75 16.75 17.75H14.75C14.2196 17.75 13.7109 17.9607 13.3358 18.3358C12.9607 18.7109 12.75 19.2196 12.75 19.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+
+  );
+}
+function ParticipantsAdminIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 8C11.21 8 13 6.21 13 4C13 1.79 11.21 0 9 0C6.79 0 5 1.79 5 4C5 6.21 6.79 8 9 8ZM9 2C10.1 2 11 2.9 11 4C11 5.1 10.1 6 9 6C7.9 6 7 5.1 7 4C7 2.9 7.9 2 9 2ZM9 10.55C6.64 8.35 3.48 7 0 7V18C3.48 18 6.64 19.35 9 21.55C11.36 19.36 14.52 18 18 18V7C14.52 7 11.36 8.35 9 10.55ZM16 16.13C13.47 16.47 11.07 17.43 9 18.95C6.94 17.43 4.53 16.46 2 16.12V9.17C4.1 9.55 6.05 10.52 7.64 12L9 13.28L10.36 12.01C11.95 10.53 13.9 9.56 16 9.18V16.13Z" fill="currentColor"/>
+</svg>
+
+
+
+  );
+}
+function AttendanceAdminIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.75 2.75H2.75C2.21957 2.75 1.71086 2.96071 1.33579 3.33579C0.960714 3.71086 0.75 4.21957 0.75 4.75V16.75C0.75 17.2804 0.960714 17.7891 1.33579 18.1642C1.71086 18.5393 2.21957 18.75 2.75 18.75H12.75C13.2804 18.75 13.7891 18.5393 14.1642 18.1642C14.5393 17.7891 14.75 17.2804 14.75 16.75V4.75C14.75 4.21957 14.5393 3.71086 14.1642 3.33579C13.7891 2.96071 13.2804 2.75 12.75 2.75H10.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 2.75C4.75 2.21957 4.96071 1.71086 5.33579 1.33579C5.71086 0.960714 6.21957 0.75 6.75 0.75H8.75C9.28043 0.75 9.78914 0.960714 10.1642 1.33579C10.5393 1.71086 10.75 2.21957 10.75 2.75C10.75 3.28043 10.5393 3.78914 10.1642 4.16421C9.78914 4.53929 9.28043 4.75 8.75 4.75H6.75C6.21957 4.75 5.71086 4.53929 5.33579 4.16421C4.96071 3.78914 4.75 3.28043 4.75 2.75Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 11.75H4.76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.75 14.75H4.76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M7.75 13.75L8.75 14.75L11.75 11.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+
+  );
+}
+function FundingAgenciesIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 18H4C3.46957 18 2.96086 17.7893 2.58579 17.4142C2.21071 17.0391 2 16.5304 2 16V8C2 7.46957 2.21071 6.96086 2.58579 6.58579C2.96086 6.21071 3.46957 6 4 6H20C20.5304 6 21.0391 6.21071 21.4142 6.58579C21.7893 6.96086 22 7.46957 22 8V13" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M18 12H18.01" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M19 22V16" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 19L19 16L16 19" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M6 12H6.01" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M14 12C14 13.1046 13.1046 14 12 14C10.8954 14 10 13.1046 10 12C10 10.8954 10.8954 10 12 10C13.1046 10 14 10.8954 14 12Z" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+  );
+}
+function CoursesAdminIcon(props) {
+  const { size = 24, ...rest } = props;
+  return (
+<svg width="24" height="21" viewBox="0 0 24 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.0154 7.85127L19.0154 9.01797V14.8692C19.0154 15.5805 18.6376 16.2384 18.0231 16.5968L12.0231 20.0968C11.4004 20.46 10.6304 20.46 10.0076 20.0968L4.00763 16.5968C3.39319 16.2384 3.01537 15.5805 3.01537 14.8692V9.01797L0.496131 7.54837C-0.165376 7.1625 -0.165377 6.20669 0.496131 5.82081L10.0076 0.272437C10.6304 -0.0908125 11.4004 -0.0908125 12.0231 0.272437L22.5193 6.39519C22.8265 6.5744 23.0154 6.9033 23.0154 7.25896V12.6846C23.0154 13.2369 22.5677 13.6846 22.0154 13.6846C21.4631 13.6846 21.0154 13.2369 21.0154 12.6846V7.85127ZM5.01537 10.1846V14.8692L11.0154 18.3692L17.0154 14.8692V10.1846L12.0231 13.0968C11.4004 13.46 10.6304 13.46 10.0076 13.0968L5.01537 10.1846ZM19.0461 6.68459L11.0154 2L2.98464 6.68459L11.0154 11.3692L19.0461 6.68459Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+</svg>
+
+  );
+}
 
 const defaultLinks = [
+  { to: "/admin-dashboard", label: "Dashboard", icon: DashboardIcon, end: true },
+  { to: "/classroom", label: "Class Room", icon: ClassRoomIcon, end: true },
+  { to: "/participants-admin", label: "Participants", icon: ParticipantsAdminIcon, end: true },
+  { to: "/attendance-admin", label: "Attendance", icon: AttendanceAdminIcon, end: true },
+  { to: "/funding-agencies", label: "Funding Agencies", icon: FundingAgenciesIcon, end: true },
+  { to: "/courses-admin", label: "Courses", icon: CoursesAdminIcon, end: true },
+  { to: "/administration", label: "Administration", icon: DashboardIcon, end: true },
   { to: "/", label: "Dashboard", icon: DashboardIcon, end: true },
   { to: "/student-dashboard", label: "Student Dashboard", icon: DashboardIcon, end: true },
   { to: "/teacher-dashboard", label: "Teacher Dashboard", icon: DashboardIcon, end: true },
@@ -267,8 +341,40 @@ const defaultLinks = [
 
 export default function Sidebar({ open, onClose, links = defaultLinks, onLogout }) {
   const [lang, setLang] = useState("en");
+  const [adminOpen, setAdminOpen] = useState(false);
   const [coursesOpen, setCoursesOpen] = useState(false);
   const [learningOpen, setLearningOpen] = useState(false);
+  const location = useLocation();
+  const administrationActive =
+    location.pathname === "/administration" ||
+    location.pathname === "/organization" ||
+    location.pathname === "/users" ||
+    location.pathname === "/create-user" ||
+    location.pathname === "/user-details" ||
+    location.pathname === "/user-details" ||
+    location.pathname === "/products" ||
+    location.pathname === "/add-products" ||
+    location.pathname === "/product-details" ||
+    location.pathname === "/product-curriculum" ||
+    location.pathname === "/add-topic" ||
+    location.pathname === "/form-templates";
+
+  useEffect(() => {
+    if (
+      location.pathname === "/organization" ||
+      location.pathname === "/users" ||
+      location.pathname === "/create-user" ||
+      location.pathname === "/products" ||
+      location.pathname === "/add-products" ||
+      location.pathname === "/product-details" ||
+      location.pathname === "/product-curriculum" ||
+      location.pathname === "/add-topic" ||
+      location.pathname === "/form-templates"
+    ) {
+      setAdminOpen(true);
+    }
+  }, [location.pathname]);
+
   return (
     <>
       {/* Backdrop — only rendered on mobile when menu is open */}
@@ -299,21 +405,122 @@ export default function Sidebar({ open, onClose, links = defaultLinks, onLogout 
         <nav className="flex flex-col gap-4">
           {links.map(({ to, label, icon: Icon, end }) => (
             <Fragment key={to}>
-              <NavLink
-                to={to}
-                end={end}
-                onClick={onClose}
-                className={({ isActive }) =>
-                  `flex items-center gap-3 px-3 py-2.5 rounded-md text-base font-medium transition-colors ${
-                    isActive
-                      ? "bg-[#D1A41A] text-[#012F65] font-semibold dark:bg-yellow-400 dark:text-slate-950"
-                      : "text-white/60 hover:bg-white/5 hover:text-white dark:text-slate-300 dark:hover:bg-slate-700/60 dark:hover:text-white"
-                  }`
-                }
-              >
-                <Icon size={18} className="shrink-0 text-current" />
-                {label}
-              </NavLink>
+              {to === "/administration" ? (
+                <section className="overflow-hidden rounded-md bg-[#0D58A7]">
+                  <button
+                    type="button"
+                    aria-expanded={adminOpen}
+                    onClick={() => setAdminOpen((isOpen) => !isOpen)}
+                    className={`flex w-full items-center gap-4 px-2 py-3 text-left text-base font-medium transition-colors ${
+                      administrationActive
+                        ? "bg-[#D1A41A] text-[#012F65]"
+                        : "bg-[#00386D] text-white/75 hover:bg-white/5 hover:text-white dark:text-slate-300 dark:hover:bg-slate-700/60 dark:hover:text-white"
+                    }`}
+                  >
+                    <Icon size={21} className="shrink-0" />
+                    <span className="flex-1">Administration</span>
+                    <ChevronDown
+                      size={18}
+                      className={`shrink-0 transition-transform ${adminOpen ? "rotate-180" : ""}`}
+                    />
+                  </button>
+
+                  {adminOpen && (
+                    <div className="space-y-3 px-0 py-1.5">
+                      <NavLink
+                        to="/organization"
+                        onClick={onClose}
+                        className={() =>
+                          `flex items-center gap-3 rounded-md px-4 py-3 text-base font-medium transition-colors ${
+                            location.pathname === "/organization"
+                              ? "bg-[#D1A41A] text-[#012F65]"
+                              : "text-white/75 hover:bg-white/5 hover:text-white"
+                          }`
+                        }
+                      >
+                        <Building2 size={22} className="shrink-0" />
+                        Organization
+                      </NavLink>
+                      <NavLink
+                        to="/users"
+                        onClick={onClose}
+                        className={({ isActive }) =>
+                          `flex items-center gap-3 rounded-md px-4 py-3 text-base font-medium transition-colors ${
+                            isActive || location.pathname === "/create-user" || location.pathname === "/user-details"
+                              ? "bg-[#D1A41A] text-[#012F65]"
+                              : "text-white/75 hover:bg-white/5 hover:text-white"
+                          }`
+                        }
+                      >
+                        <Users size={22} className="shrink-0" />
+                        Users
+                      </NavLink>
+                      <NavLink
+                        to="/products"
+                        onClick={onClose}
+                        className={() =>
+                          `flex items-center gap-3 rounded-md px-4 py-3 text-base font-medium transition-colors ${
+                            location.pathname === "/products" ||
+                            location.pathname === "/add-products" ||
+                            location.pathname === "/product-details" ||
+                            location.pathname === "/product-curriculum" ||
+                            location.pathname === "/add-topic"
+                              ? "bg-[#D1A41A] text-[#012F65]"
+                              : "text-white/75 hover:bg-white/5 hover:text-white"
+                          }`
+                        }
+                      >
+                        <Package size={22} className="shrink-0" />
+                        Products
+                      </NavLink>
+                      <NavLink
+                        to="/form-templates"
+                        onClick={onClose}
+                        className={() =>
+                          `flex items-center gap-3 rounded-md px-4 py-3 text-base font-medium transition-colors ${
+                            location.pathname === "/form-templates"
+                              ? "bg-[#D1A41A] text-[#012F65]"
+                              : "text-white/75 hover:bg-white/5 hover:text-white"
+                          }`
+                        }
+                      >
+                        <ClipboardList size={22} className="shrink-0" />
+                        Form Templates
+                      </NavLink>
+                      <NavLink
+                        to="/permissions"
+                        onClick={onClose}
+                        className={() =>
+                          `flex items-center gap-3 rounded-md px-4 py-3 text-base font-medium transition-colors ${
+                            location.pathname === "/permissions"
+                              ? "bg-[#D1A41A] text-[#012F65]"
+                              : "text-white/75 hover:bg-white/5 hover:text-white"
+                          }`
+                        }
+                      >
+                        <ShieldCheck size={22} className="shrink-0" />
+                        Permissions
+                      </NavLink>
+                    </div>
+                  )}
+                </section>
+              ) : (
+                <NavLink
+                  to={to}
+                  end={end}
+                  onClick={onClose}
+                  className={({ isActive }) =>
+                    `flex items-center gap-3 px-3 py-2.5 rounded-md text-base font-medium transition-colors ${
+                      isActive || (to === "/funding-agencies" && location.pathname === "/create-agencies") || (to === "/participants-admin" && location.pathname === "/participants-details")
+                        ? "bg-[#D1A41A] text-[#012F65] font-semibold dark:bg-yellow-400 dark:text-slate-950"
+                        : "text-white/60 hover:bg-white/5 hover:text-white dark:text-slate-300 dark:hover:bg-slate-700/60 dark:hover:text-white"
+                    }`
+                  }
+                >
+                  <Icon size={18} className="shrink-0 text-current" />
+                  {label}
+                </NavLink>
+              )}
 
               {to === "/student-dashboard" && (
                 <>

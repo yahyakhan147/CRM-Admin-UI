@@ -109,10 +109,10 @@ export default function HomeWorkQuestions({ onMenuClick }) {
   return (
     <>
     <Topbar
-              title="Welcome, Fatima"
-              subtitle="Teacher! You’re doing great."
-              onMenuClick={onMenuClick}
-            />
+          title="Welcome, Fatima"
+          subtitle="Teacher! You’re doing great."
+          onMenuClick={onMenuClick}
+      />
     <div className="min-h-screen bg-[#f3f6fd] px-0 py-0 font-sans text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
       <div className="mx-auto">
         <h1 className="mb-4 text-[32px] font-bold tracking-tight text-[#0b1633] dark:text-white">All Question Result</h1>
