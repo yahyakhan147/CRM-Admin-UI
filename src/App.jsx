@@ -46,7 +46,26 @@ import HomeWorkDetails from "./pages/HomeWorkDetails";
 import TicketDetail from "./pages/TicketDetail";
 import Questions from "./pages/Questions";
 import GenerateExam from "./pages/GenerateExam";
-
+import Administration from "./pages/Administration";
+import Organization from "./pages/Organization";
+import Users from "./pages/Users";
+import AdminDashboard from "./pages/AdminDashboard";
+import Products from "./pages/Products";
+import AddProducts from "./pages/AddProducts";
+import ProductDetails from "./pages/ProductDetails";
+import ProductCurriculum from "./pages/ProductCurriculum";
+import AddTopic from "./pages/AddTopic";
+import FormTemplates from "./pages/FormTemplates";
+import Permissions from "./pages/Permissions";
+import ClassRoom from "./pages/ClassRoom";
+import ParticipantsAdmin from "./pages/ParticipantsAdmin";
+import ParticipantsDetails from "./pages/ParticipantsDetails";
+import AttendanceAdmin from "./pages/AttendanceAdmin";
+import FundingAgencies from "./pages/FundingAgencies";
+import CreateAgencies from "./pages/CreateAgencies";
+import CoursesAdmin from "./pages/CoursesAdmin";
+import CreateUser from "./pages/CreateUser";
+import UserDetails from "./pages/UserDetails";
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -83,6 +102,26 @@ export default function App() {
       <main className={isLoginPage ? "min-h-screen w-full bg-slate-100 dark:bg-slate-950" : "flex-1 min-w-0 bg-slate-100 px-6 py-8 dark:bg-slate-950 md:px-10 lg:px-6 xl:px-8"}>
         <Routes>
           <Route path="/login" element={<Login />} />
+          <Route path="/admin-dashboard" element={<AdminDashboard onMenuClick={() => setMenuOpen(true)} />} />
+          <Route path="/administration" element={<Administration onMenuClick={() => setMenuOpen(true)} />} />
+            <Route path="/organization" element={<Organization onMenuClick={() => setMenuOpen(true)} />} />
+              <Route path="/users" element={<Users onMenuClick={() => setMenuOpen(true)} />} />
+                <Route path="/products" element={<Products onMenuClick={() => setMenuOpen(true)} />} />
+                  <Route path="/add-products" element={<AddProducts onMenuClick={() => setMenuOpen(true)} />} />
+                    <Route path="/product-details" element={<ProductDetails onMenuClick={() => setMenuOpen(true)} />} />
+                      <Route path="/product-curriculum" element={<ProductCurriculum onMenuClick={() => setMenuOpen(true)} />} />
+                        <Route path="/add-topic" element={<AddTopic onMenuClick={() => setMenuOpen(true)} />} />
+                          <Route path="/form-templates" element={<FormTemplates onMenuClick={() => setMenuOpen(true)} />} />
+                            <Route path="/permissions" element={<Permissions onMenuClick={() => setMenuOpen(true)} />} />
+                              <Route path="/classroom" element={<ClassRoom onMenuClick={() => setMenuOpen(true)} />} />
+                                <Route path="/participants-admin" element={<ParticipantsAdmin onMenuClick={() => setMenuOpen(true)} />} />
+                                  <Route path="/participants-details" element={<ParticipantsDetails onMenuClick={() => setMenuOpen(true)} />} />
+                                    <Route path="/attendance-admin" element={<AttendanceAdmin onMenuClick={() => setMenuOpen(true)} />} />
+                                      <Route path="/funding-agencies" element={<FundingAgencies onMenuClick={() => setMenuOpen(true)} />} />
+                                        <Route path="/create-agencies" element={<CreateAgencies onMenuClick={() => setMenuOpen(true)} />} />
+                                          <Route path="/courses-admin" element={<CoursesAdmin onMenuClick={() => setMenuOpen(true)} />} />
+                                            <Route path="/create-user" element={<CreateUser onMenuClick={() => setMenuOpen(true)} />} />
+                                              <Route path="/user-details" element={<UserDetails onMenuClick={() => setMenuOpen(true)} />} />
           <Route path="/" element={<Dashboard onMenuClick={() => setMenuOpen(true)} />} />   
             <Route path="/student-dashboard" element={<StudentDashboard onMenuClick={() => setMenuOpen(true)} />} />
               <Route path="/teacher-dashboard" element={<TeacherDashboard onMenuClick={() => setMenuOpen(true)} />} />
